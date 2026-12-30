@@ -1,0 +1,6 @@
+- insert:
+    - id: default-model-lock
+      name: "@ltw2522/dsh-default-model-lock"
+      config:
+        provider: deepseek-account
+        model: deepseek-flash

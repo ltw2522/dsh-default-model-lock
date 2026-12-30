@@ -1,0 +1,56 @@
+{
+  "name": "@ltw2522/dsh-default-model-lock",
+  "version": "1.2.1",
+  "description": "锁定 DSH 的全局默认模型；会话内临时切换模型只影响该会话，锁定目标可在插件详情页的设置卡片里更换。",
+  "license": "MIT",
+  "author": "ltw2522",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "default-model",
+    "model-lock"
+  ],
+  "type": "module",
+  "engines": {
+    "dsh": ">=0.4.0-0 <0.5.0-0",
+    "node": ">=20"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ltw2522/dsh-default-model-lock.git"
+  },
+  "homepage": "https://github.com/ltw2522/dsh-default-model-lock#readme",
+  "bugs": {
+    "url": "https://github.com/ltw2522/dsh-default-model-lock/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}
